@@ -1,0 +1,92 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Salvia, Emilie": {},
+    "Vidal, Julie": {},
+    "Aite, Anais": {},
+    "Goubrievsky, Alexandra": {},
+    "Cassotti, Mathieu": {},
+    "Houdé, Olivier": {},
+    "Borst, Grégoire": {},
+    "Poirel, Nicolas": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/QU4WSD",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.ijpsycho.2026.113500",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001414",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001414",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.7910/DVN/VKSJIM",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.7910/DVN/7RNARB",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "title": "Cool and Hot Stroop Inhibitory Control Development — Adults Raw 256-Channel EEG",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "58.12 GB (118 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "High-density 256-channel EEG recorded from 29 typically developing young adults (18-21 years) performing cool (color-word) and hot (emotional face-word) Stroop tasks. The data support investigation of the development of cool and hot inhibitory control, and form the adult cohort of a three-cohort developmental ERP study that also includes children and adolescents. Raw EGI recordings were converted to BIDS-formatted BrainVision files with decoded event markers.",
+  "methods_description": "Continuous EEG was recorded at 1000 Hz with a 256-channel EGI HydroCel Geodesic Sensor Net and Net Amps 300 amplifier, referenced to the vertex (Cz, E257), with impedances below 100 kOhm. In the cool Stroop task participants reported the ink color of congruent or incongruent color words. In the hot Stroop task they judged the emotional expression of faces with congruent or incongruent emotion words. NetStation raw files were converted to BrainVision format with MNE-Python and the digital triggers were decoded into events.tsv files.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Stroop task"
+    },
+    {
+      "term": "inhibitory control"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "cognitive development"
+    },
+    {
+      "term": "emotion"
+    },
+    {
+      "term": "young adults"
+    }
+  ],
+  "source_hash": "a365cdbd9fae929544a97d8a6f25e29af23dfafc1188a89b10ef00db3b00513d"
+}
