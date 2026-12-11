@@ -1,0 +1,4 @@
+*.vhdr annex.largefiles=nothing
+*.vmrk annex.largefiles=nothing
+*.json annex.largefiles=nothing
+*.tsv annex.largefiles=nothing
