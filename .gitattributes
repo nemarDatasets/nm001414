@@ -1,4 +1,9 @@
 *.vhdr annex.largefiles=nothing
-*.vmrk annex.largefiles=(largerthan=95kb)
-*.json annex.largefiles=(largerthan=95kb)
-*.tsv annex.largefiles=(largerthan=95kb)
+*.vmrk annex.largefiles=nothing
+*.json annex.largefiles=nothing
+*.tsv annex.largefiles=nothing
+*.md annex.largefiles=nothing
+*.html annex.largefiles=nothing
+README annex.largefiles=nothing
+CHANGES annex.largefiles=nothing
+LICENSE annex.largefiles=nothing

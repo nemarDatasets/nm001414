@@ -1,3 +1,8 @@
+1.0.2 2026-12-14
+  - Store the QC HTML report in regular Git and synchronize its dataset title without changing recorded QC values.
+  - Address the December 14 title denial: restore the exact registered source title in dataset_description.json and catalog metadata; keep conversion scope prominent in README and catalog description.
+  - Match Authors to the pinned source dataset creator; retain the study authors in the paper citation.
+
 1.0.1 2026-12-11
   - Verify regular-Git BrainVision headers and NEMAR validation pipeline.
 

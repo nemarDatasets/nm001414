@@ -1,20 +1,13 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Cool and Hot Stroop Inhibitory Control Development — Adults Raw 256-Channel EEG",
-  "description": "Raw continuous 256-channel high-density EEG recorded from 29 typically developing young adults (aged 18-21 years) performing cool (color-word) and hot (emotional face-word) Stroop tasks. The data are part of a three-cohort developmental study of inhibitory control, with companion child and adolescent deposits. Recordings were converted from EGI NetStation format to BIDS-compliant BrainVision files with decoded event markers.",
+  "title": "Adults EEG Data",
+  "description": "Adult EEG from the Cool and Hot Stroop study, acquired with a 256-channel EGI net plus vertex reference (257 recorded channels). Raw continuous 256-channel high-density EEG recorded from 29 typically developing young adults (aged 18-21 years) performing cool (color-word) and hot (emotional face-word) Stroop tasks. The data are part of a three-cohort developmental study of inhibitory control, with companion child and adolescent deposits. Recordings were converted from EGI NetStation format to BIDS-compliant BrainVision files with decoded event markers.",
   "methods_description": "EEG was recorded continuously at 1000 Hz with a 256-channel EGI HydroCel Geodesic Sensor Net and Net Amps 300 amplifier, with vertex (Cz) reference and impedances below 100 kOhm. In the cool Stroop task, participants reported the ink color of congruent or incongruent color words. In the hot Stroop task, participants judged facial emotion while ignoring congruent or incongruent emotion words. Raw EGI files were converted to BrainVision format with MNE-Python, and digital triggers were decoded into events.tsv files.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
-    "Salvia, Emilie": {},
-    "Vidal, Julie": {},
-    "Aite, Anais": {},
-    "Goubrievsky, Alexandra": {},
-    "Cassotti, Mathieu": {},
-    "Houdé, Olivier": {},
-    "Borst, Grégoire": {},
-    "Poirel, Nicolas": {}
+    "Salvia, Emilie": {}
   },
   "keywords": [
     {
