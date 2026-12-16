@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Adults EEG Data",
-  "description": "Raw high-density (256-channel EGI HydroCel plus vertex reference) EEG recorded at 1000 Hz from 29 typically developing young adults aged 18-21 years performing cool (color-word) and hot (emotional face-word) Stroop tasks. The dataset is the young-adult cohort of a three-cohort study on the development of cool and hot inhibitory control from late childhood to adulthood. Recordings were converted from EGI NetStation format to BIDS-EEG BrainVision format with event annotations.",
-  "methods_description": "EEG was recorded continuously at 1000 Hz with a 256-channel EGI HydroCel Geodesic Sensor Net and Net Amps 300 amplifier, using a vertex (Cz) reference, impedances below 100 kOhm and no online software filters. Participants completed a cool Stroop task (naming ink color of congruent/incongruent color words) and a hot Stroop task (judging facial emotion with congruent/incongruent emotion words). Raw EGI files were converted to BrainVision with MNE-Python and triggers were decoded into events.tsv files.",
+  "description": "High-density 257-channel EEG recorded from 29 typically developing young adults (18-21 years) performing cool (color-word) and hot (emotional face-word) Stroop tasks. The dataset is the young adult cohort of a three-cohort developmental study of inhibitory control event-related potentials. Data were converted from EGI NetStation format to BIDS-EEG BrainVision format with decoded event triggers.",
+  "methods_description": "Continuous EEG was recorded at 1000 Hz with a 256-channel EGI HydroCel Geodesic Sensor Net and Net Amps 300 amplifier, referenced to the vertex (Cz, E257), with impedances below 100 kOhm. In the cool Stroop task participants reported ink color of congruent or incongruent color words; in the hot Stroop task they judged facial emotion while ignoring congruent or incongruent emotion words. Raw EGI files were converted to BrainVision with MNE-Python and digital triggers were decoded into events.tsv files.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,13 +23,13 @@
       "term": "event-related potentials"
     },
     {
-      "term": "high-density EEG"
+      "term": "emotion"
     },
     {
       "term": "young adults"
     },
     {
-      "term": "cognitive development"
+      "term": "high-density EEG"
     }
   ],
   "related_identifiers": [
@@ -82,5 +82,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b34dd5e7ca2eedee5df5b6abb6964ef5b17baf38780737efe68533692c510345"
+  "source_hash": "19005f17a565e96133c69491f7e4fd79ed7a0f35870096984125ca6c510b0f00"
 }
