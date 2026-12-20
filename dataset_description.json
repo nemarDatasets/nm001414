@@ -1,5 +1,5 @@
 {
-  "Name": "Adults EEG Data",
+  "Name": "Adults EEG Data: Cool and Hot Stroop Study (256-ch EGI)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",

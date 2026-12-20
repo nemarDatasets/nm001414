@@ -1,4 +1,4 @@
-# Adults EEG Data
+# Adults EEG Data: Cool and Hot Stroop Study (256-ch EGI)
 
 Adult EEG from the Cool and Hot Stroop study, acquired with a 256-channel EGI net plus vertex reference (257 recorded channels).
 
