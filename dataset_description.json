@@ -1,9 +1,9 @@
 {
-  "Name": "Adults EEG Data: Cool and Hot Stroop Study (256-ch EGI)",
+  "Name": "Adults EEG Data (dataverse:QU4WSD)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "Authors": [
     "Salvia, Emilie"
   ],
