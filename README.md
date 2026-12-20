@@ -28,6 +28,6 @@ Raw continuous 257-channel high-density scalp electroencephalography (`EEG`, 256
 
 ## File Layout
 
-- `sub-306/`..`sub-340/` (29 participants): per-participant `eeg/` directories containing BrainVision recordings (`*_task-{coolstroop,hotstroop}_eeg.{vhdr,vmrk,eeg}`), `*_eeg.json`, `*_channels.tsv`, and `*_events.tsv` (58 recordings total, 257 channels at 1000 Hz).
+- `sub-306/`..`sub-336/` excluding `sub-308` and `sub-320` (29 participants): per-participant `eeg/` directories containing BrainVision recordings (`*_task-{coolstroop,hotstroop}_run-01_eeg.{vhdr,vmrk,eeg}`), `*_task-{coolstroop,hotstroop}_run-01_eeg.json`, `*_task-{coolstroop,hotstroop}_run-01_channels.tsv`, and `*_task-{coolstroop,hotstroop}_run-01_events.tsv` (58 recordings total, 257 channels at 1000 Hz). Note: `age` and `sex` are `n/a` in `participants.tsv` because the upstream Dataverse deposit provides only cohort-level summary statistics (mean 19.41 +/- 0.91 years, 16 female, 13 male in Salvia et al., 2026) and omits `sub-308` and `sub-320`.
 - Root metadata: `dataset_description.json`, `participants.tsv`, `participants.json`, `events.json`, `CHANGES`, `LICENSE`, and `README.md`.
 - `derivatives/neuralreport/`: automated quality-control summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).

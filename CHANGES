@@ -1,3 +1,6 @@
+1.0.5	2026-12-20
+	- Corrected README.md File Layout subject range to sub-306..sub-336 (excluding sub-308 and sub-320), added _run-01_ entity to recording filename patterns, and explained n/a age/sex entries in participants.tsv.
+
 1.0.4	2026-12-20
 	- Updated dataset Name and README.md H1 to "Adults EEG Data (dataverse:QU4WSD)" matching the upstream Harvard Dataverse title without a subtitle.
 	- Added File Layout section to README.md and wrote official CC0-1.0 LICENSE text.
