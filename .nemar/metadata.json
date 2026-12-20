@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Adults EEG Data (dataverse:QU4WSD)",
-  "description": "High-density (256-channel EGI) EEG recorded from 29 typically developing young adults aged 18-21 years performing cool (color-word) and hot (emotional face-word) Stroop tasks. The dataset is the adult cohort of a three-cohort developmental study of inhibitory control event-related potentials. Raw recordings were converted from EGI NetStation format to BIDS-EEG BrainVision format.",
-  "methods_description": "Continuous EEG was recorded at 1000 Hz with a 256-channel HydroCel Geodesic Sensor Net and Net Amps 300 amplifier, referenced to the vertex (Cz), with impedances below 100 kOhm. In the cool Stroop task participants reported the ink color of congruent or incongruent color words. In the hot Stroop task they judged the emotional expression of faces shown with congruent or incongruent emotion words. Recordings were converted to BrainVision with MNE-Python and digital triggers were decoded into events files.",
+  "description": "High-density (256-channel EGI HydroCel plus vertex reference) EEG recordings from 29 typically developing young adults aged 18-21 years performing cool (color-word) and hot (emotional face-word) Stroop tasks. The data are part of a three-cohort developmental study of inhibitory control spanning late childhood to young adulthood. Raw NetStation recordings were converted to BIDS BrainVision format with decoded event markers.",
+  "methods_description": "EEG was recorded continuously at 1000 Hz with a 256-channel EGI HydroCel Geodesic Sensor Net and Net Amps 300 amplifier, referenced to the vertex (Cz), with impedances below 100 kOhm. In the cool Stroop task participants reported the ink color of congruent or incongruent color words. In the hot Stroop task they judged facial emotion while ignoring congruent or incongruent emotion words. Recordings were converted from EGI Simple Binary to BrainVision with MNE-Python.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,22 +14,24 @@
       "term": "EEG"
     },
     {
-      "term": "event-related potentials"
-    },
-    {
       "term": "Stroop task"
     },
     {
       "term": "inhibitory control"
     },
     {
+      "term": "event-related potentials"
+    },
+    {
       "term": "cognitive development"
     },
     {
-      "term": "young adults"
+      "term": "high-density EEG"
     },
     {
-      "term": "high-density EEG"
+      "term": "Young Adult",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D055815"
     }
   ],
   "related_identifiers": [
@@ -82,5 +84,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "3f1f5b3906f5c80bca95e1a3c19b278eb384e9ff9581657f0e80c8e43a99071d"
+  "source_hash": "50c44b965cd22b86c269f8ebf3639397d3ef075e2136fe36666b9bb350c68391"
 }
