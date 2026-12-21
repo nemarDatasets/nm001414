@@ -1,3 +1,6 @@
+1.0.7	2026-12-21
+	- Scoped the ethics and consent statement in README.md and dataset_description.json to the adult participants in this deposit.
+
 1.0.6	2026-12-20
 	- Removed internal CLI reference from README.md Derivatives section.
 

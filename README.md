@@ -20,7 +20,7 @@ Raw continuous 257-channel high-density scalp electroencephalography (`EEG`, 256
 
 - **Upstream Dataset Citation**: Salvia, Emilie (2026). *Adults EEG Data* (version `1.0`). Harvard Dataverse. https://doi.org/10.7910/DVN/QU4WSD (`CC0-1.0`).
 - **Companion Publication**: Salvia, E., Vidal, J., Aite, A., Goubrievsky, A., et al. (2026). The development of cool and hot inhibitory control from late childhood to young adulthood: An ERP study. *International Journal of Psychophysiology*, 113500. https://doi.org/10.1016/j.ijpsycho.2026.113500
-- **Ethics**: "The study received approval from the Ethics Committee of the Paris Cité University (IRB#2018–64) and complied with the Declaration of Helsinki. Prior to testing, written informed consent was obtained from adult participants and, for children and adolescent participants, from their parents or legal guardians." (`doi:10.1016/j.ijpsycho.2026.113500`)
+- **Ethics**: Approved by the Ethics Committee of the Paris Cité University (IRB#2018-64) in compliance with the Declaration of Helsinki; prior to testing, written informed consent was obtained from all adult participants in this deposit (`doi:10.1016/j.ijpsycho.2026.113500`).
 
 ## Derivatives
 
