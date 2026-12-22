@@ -1,6 +1,6 @@
-# Adults EEG Data: Cool and Hot Stroop Task
+# Adults EEG Data (Salvia et al., 2026)
 
-Adult EEG from the Cool and Hot Stroop study, acquired with a 256-channel EGI HydroCel net plus vertex reference (257 recorded EEG channels). The upstream Harvard Dataverse deposit is registered verbatim under the title `"Adults EEG Data"` (`doi:10.7910/DVN/QU4WSD`, version `1.0`, `CC0-1.0`); this title is expanded here with the experimental task subtitle from the companion paper (Salvia et al., 2026, `doi:10.1016/j.ijpsycho.2026.113500`) to provide a descriptive study name of at least 25 characters.
+Adult EEG from the Cool and Hot Stroop study, acquired with a 256-channel EGI HydroCel net plus vertex reference (257 recorded EEG channels). The upstream Harvard Dataverse deposit is titled `"Adults EEG Data"` (`doi:10.7910/DVN/QU4WSD`, version `1.0`, `CC0-1.0`); because that title is short, the dataset name adds the author and year of the deposit. The companion paper is Salvia et al., 2026 (`doi:10.1016/j.ijpsycho.2026.113500`).
 
 ## Overview
 
@@ -10,7 +10,7 @@ Raw continuous 257-channel high-density scalp electroencephalography (`EEG`, 256
 
 - **Cohort and Companion Deposits**: Part of the three-cohort developmental inhibitory control ERP study deposited on Harvard Dataverse under `CC0-1.0`: Children aged 9-12 years (`doi:10.7910/DVN/VKSJIM`, 19 participants), Adolescents aged 13-15 years (`doi:10.7910/DVN/7RNARB`, 26 participants), and Young Adults aged 18-21 years (`doi:10.7910/DVN/QU4WSD`, 29 participants). All `29` participants in `doi:10.7910/DVN/QU4WSD` are right-handed native/fluent French speakers with normal or corrected-to-normal vision.
 - **Tasks (`task-coolstroop` and `task-hotstroop`)**: In `task-coolstroop`, participants reported the ink color (red, yellow, green, blue) of congruent or incongruent color words while ignoring word meaning. In `task-hotstroop`, participants judged the emotional expression of faces while ignoring congruent or incongruent emotion words displayed beneath each face.
-- **Hardware and Conversion**: Recorded continuously at `1000.0 Hz` via an Electrical Geodesics Inc. (`EGI`) `256-channel HydroCel Geodesic Sensor Net` and `Net Amps 300 1.0.1` DC amplifier with common vertex reference (`Cz`, channel `E257`, impedances `< 100 kOhm`, `50.0 Hz` mains, no software filters). Converted to BrainVision format via MNE-Python (`mne.io.read_raw_egi` -> `mne.export.export_raw`), stripping embedded NetStation acquisition dates for de-identification while decoding all digital trigger channels (`CoCV`, `CoIV`, `CoCF`, `CoIF`, `HoCV`, `HoIV`, `HoCF`, `HoIF`, `stm+`, `resp`, `fix+`, `fcv+`, `bgin`) into `*_events.tsv` (`2,336` or more events per recording, documented in `events.json`).
+- **Hardware and Conversion**: Recorded continuously at `1000.0 Hz` via an Electrical Geodesics Inc. (`EGI`) `256-channel HydroCel Geodesic Sensor Net` and `Net Amps 300 1.0.1` DC amplifier with common vertex reference (`Cz`, channel `E257`, impedances `< 100 kOhm`, `50.0 Hz` mains, no software filters). Converted to BrainVision format via MNE-Python (`mne.io.read_raw_egi` -> `mne.export.export_raw`), stripping embedded NetStation acquisition dates for de-identification while decoding all digital trigger channels (`CoCV`, `CoIV`, `CoCF`, `CoIF`, `HoCV`, `HoIV`, `HoCF`, `HoIF`, `stm+`, `resp`, `fix+`, `fcv+`, `bgin`) into `*_events.tsv` (2,336 to 2,352 events per recording, documented in `events.json`).
 
 ## What Was Included and Omitted
 
@@ -20,7 +20,7 @@ Raw continuous 257-channel high-density scalp electroencephalography (`EEG`, 256
 
 - **Upstream Dataset Citation**: Salvia, Emilie (2026). *Adults EEG Data* (version `1.0`). Harvard Dataverse. https://doi.org/10.7910/DVN/QU4WSD (`CC0-1.0`).
 - **Companion Publication**: Salvia, E., Vidal, J., Aïte, A., Goubrievsky, A., Auvray, L., & Borst, G. (2026). The development of cool and hot inhibitory control from late childhood to young adulthood: An ERP study. *International Journal of Psychophysiology*, 113500. https://doi.org/10.1016/j.ijpsycho.2026.113500
-- **Ethics**: Approved by the Ethics Committee of the Paris Cité University (IRB#2018-64) in compliance with the Declaration of Helsinki; prior to testing, written informed consent was obtained from all adult participants in this deposit (`doi:10.1016/j.ijpsycho.2026.113500`).
+- **Ethics**: "The study received approval from the Ethics Committee of the Paris Cité University (IRB#2018–64) and complied with the Declaration of Helsinki." (quoted from Salvia et al., 2026, `doi:10.1016/j.ijpsycho.2026.113500`). The paper covers three age cohorts; this deposit contains only the young adult cohort.
 
 ## Derivatives
 
