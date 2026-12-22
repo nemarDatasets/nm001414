@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Adults EEG Data`.
+Automated signal quality and feasibility summary for `Adults EEG Data: Cool and Hot Stroop Task`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

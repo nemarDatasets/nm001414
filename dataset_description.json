@@ -1,14 +1,14 @@
 {
-  "Name": "Adults EEG Data (dataverse:QU4WSD)",
+  "Name": "Adults EEG Data: Cool and Hot Stroop Task",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
-  "Version": "1.0.7",
+  "Version": "1.0.8",
   "Authors": [
     "Salvia, Emilie"
   ],
   "EthicsApprovals": [
-    "Approved by the Ethics Committee of the Paris Cit\u00e9 University (IRB#2018-64) in compliance with the Declaration of Helsinki; prior to testing, written informed consent was obtained from all adult participants."
+    "Approved by the Ethics Committee of the Paris Cité University (IRB#2018-64) in compliance with the Declaration of Helsinki; prior to testing, written informed consent was obtained from all adult participants."
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.ijpsycho.2026.113500"

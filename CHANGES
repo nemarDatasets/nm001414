@@ -1,3 +1,7 @@
+1.0.8	2026-12-22
+	- Updated Name and README.md H1 to "Adults EEG Data: Cool and Hot Stroop Task" (removing the accession suffix while preserving the exact 15-character Harvard Dataverse title "Adults EEG Data" in README.md).
+	- Added participant_id definition to participants.json, added derivatives/neuralreport/** rule to .gitattributes, and regenerated derivatives/neuralreport for version 1.0.8.
+
 1.0.7	2026-12-21
 	- Scoped the ethics and consent statement in README.md and dataset_description.json to the adult participants in this deposit.
 

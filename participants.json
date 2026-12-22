@@ -1,4 +1,7 @@
 {
+  "participant_id": {
+    "Description": "Unique BIDS participant identifier (sub-306 through sub-336, excluding sub-308 and sub-320)"
+  },
   "species": {
     "Description": "Binomial species name of participant"
   },

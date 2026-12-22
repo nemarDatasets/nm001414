@@ -1,8 +1,8 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-11T12:52:09+00:00",
-  "dataset_id": "hdv_qu4wsd_adults",
-  "dataset_title": "Cool and Hot Stroop Inhibitory Control Development \u2014 Adults Raw 256-Channel EEG",
+  "generated_at": "2026-12-22T06:43:33+00:00",
+  "dataset_id": "nm001414",
+  "dataset_title": "Adults EEG Data: Cool and Hot Stroop Task",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",
@@ -206,7 +206,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261211T125203Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261222T064106Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -224,30 +224,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "6a041515e4b76880",
+      "cache_root": "11da0ce22d51453f",
       "complete": true
     },
-    "generated_at": "2026-12-11T12:52:03+00:00",
-    "invocation_id": "740f52ddc0b64e8e8e186ee7227fee5f",
+    "generated_at": "2026-12-22T06:41:06+00:00",
+    "invocation_id": "5a15c9e042fd4ef5a509e68659baab1e",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00012846291065216064,
-        "overview": 0.0010569989681243896,
-        "data_volume": 0.00674690306186676,
-        "study_overview": 0.7294990867376328,
-        "sensor3d": 0.00012318789958953857,
-        "events": 0.023755550384521484,
-        "evoked": 2.3096799850463867e-06,
-        "decoding": 3.7997961044311523e-06,
-        "drop_grid": 3.919005393981934e-06,
-        "encoding": 3.6507844924926758e-06,
-        "connectivity": 3.904104232788086e-06,
-        "config": 0.0048632025718688965,
-        "runtime": 0.00012534856796264648
+        "verdict": 0.00015926361083984375,
+        "overview": 0.0006819367408752441,
+        "data_volume": 0.006231069564819336,
+        "study_overview": 9.109831050038338,
+        "sensor3d": 0.0001993924379348755,
+        "events": 0.03398263454437256,
+        "evoked": 2.5779008865356445e-06,
+        "decoding": 2.518296241760254e-06,
+        "drop_grid": 2.130866050720215e-06,
+        "encoding": 1.862645149230957e-06,
+        "connectivity": 2.3096799850463867e-06,
+        "config": 0.4099654257297516,
+        "runtime": 0.0001516789197921753
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -255,7 +255,7 @@
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-11T12:52:03+00:00",
+      "recorded_at": "2026-12-22T06:41:06+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -263,19 +263,19 @@
         "cluster": "inline",
         "analysis": "5f387754030153f9cb2b7c9d1006b03382c56036525643bbcb6f3782f405785e"
       },
-      "total_s": 1.83683580160141,
-      "accounted_s": 1.6776006072759628,
-      "overhead_s": 0.15923519432544708,
+      "total_s": 18.836175799369812,
+      "accounted_s": 12.881762564182281,
+      "overhead_s": 5.9544132351875305,
       "phases": {
-        "events loading (Study.run)": 0.7137026637792587,
-        "events url map": 0.019327640533447266,
-        "figures build": 0.000917971134185791,
-        "verdict": 0.0003629922866821289,
-        "report + figures": 0.9432893395423889
+        "events loading (Study.run)": 1.7395281940698624,
+        "events url map": 0.04006969928741455,
+        "figures build": 0.0014491677284240723,
+        "verdict": 0.0006325989961624146,
+        "report + figures": 11.100082904100418
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261211T125203Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261222T064106Z_validation.single.html"
   },
   "failures": []
 }
