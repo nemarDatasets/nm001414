@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Adults EEG Data: Cool and Hot Stroop Task",
-  "description": "Raw continuous 257-channel high-density EEG from 29 typically developing young adults (aged 18-21 years) performing cool (color-word) and hot (emotional face-word) Stroop tasks. It is the young-adult cohort of a three-cohort developmental study of inhibitory control from late childhood to young adulthood. The data were converted from EGI NetStation format to BIDS-EEG BrainVision format.",
-  "methods_description": "EEG was recorded continuously at 1000 Hz with a 256-channel EGI HydroCel Geodesic Sensor Net and a Net Amps 300 amplifier, with a vertex (Cz) reference and impedances below 100 kOhm. In the cool Stroop task, participants reported the ink color of congruent or incongruent color words. In the hot Stroop task, they judged the emotional expression of faces shown with congruent or incongruent emotion words. Recordings were converted to BrainVision format with MNE-Python, and the digital triggers were decoded into events files.",
+  "title": "Adults EEG Data (Salvia et al., 2026)",
+  "description": "High-density (256-channel EGI HydroCel) EEG recorded from 29 typically developing young adults aged 18-21 years performing cool (color-word) and hot (emotional face-word) Stroop tasks. The dataset is the young adult cohort of a three-cohort developmental study of inhibitory control and contains 58 continuous recordings converted to BIDS-EEG BrainVision format with decoded event markers. The companion paper (Salvia et al., 2026) covers all three cohorts (children, adolescents, young adults); this dataset contains only the young adult cohort.",
+  "methods_description": "EEG was recorded continuously at 1000 Hz with a 256-channel EGI HydroCel Geodesic Sensor Net and Net Amps 300 amplifier, using a vertex (Cz) reference with impedances below 100 kOhm. In the cool Stroop task participants reported the ink color of congruent or incongruent color words. In the hot Stroop task they judged the emotional expression of faces shown with congruent or incongruent emotion words. Recordings were converted from NetStation Simple Binary to BrainVision format with MNE-Python.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,19 +14,28 @@
       "term": "EEG"
     },
     {
-      "term": "Stroop task"
+      "term": "inhibitory control"
     },
     {
-      "term": "inhibitory control"
+      "term": "Stroop task"
     },
     {
       "term": "event-related potentials"
     },
     {
-      "term": "emotion"
+      "term": "young adults"
     },
     {
-      "term": "young adults"
+      "term": "cognitive development"
+    },
+    {
+      "term": "high-density EEG"
+    },
+    {
+      "term": "emotional faces"
+    },
+    {
+      "term": "cognitive control"
     }
   ],
   "related_identifiers": [
@@ -79,5 +88,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "17d319ab1db7a8b2598af3869de9ebf1b1ad5f44a9bc29e8fcc74f56bf88dcc7"
+  "source_hash": "9fc55bd85bba9a702fd9caf740aa945ed4f64b168a08cc3e1f054769d595f824"
 }
