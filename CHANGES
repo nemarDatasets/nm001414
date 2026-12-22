@@ -1,3 +1,7 @@
+1.0.13	2026-12-22
+	- LICENSE is now the unmodified SPDX text of CC0-1.0, without an added first line. Recordings are unchanged.
+	- Regenerated derivatives/neuralreport/ for this version.
+
 1.0.12	2026-12-22
 	- Removed internal job-scheduler fields from derivatives/neuralreport/summary.json and refreshed the report for version 1.0.12.
 
