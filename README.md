@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001414-blue)](https://doi.org/10.82901/nemar.nm001414)
+
 # Adults EEG Data (Salvia et al., 2026)
 
 Adult EEG from the Cool and Hot Stroop study, acquired with a 256-channel EGI HydroCel net plus vertex reference (257 recorded EEG channels). The upstream Harvard Dataverse deposit is titled `"Adults EEG Data"` (`doi:10.7910/DVN/QU4WSD`, version `1.0`, `CC0-1.0`); because that title is short, the dataset name adds the author and year of the deposit. The companion paper is Salvia et al., 2026 (`doi:10.1016/j.ijpsycho.2026.113500`).
